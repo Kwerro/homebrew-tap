@@ -1,6 +1,6 @@
 cask "kwerro-studio" do
-  version "0.1.0"
-  sha256 "d467a797987e9835c31d390985aed3a07790baed20a4db86678ca078f7bd217a"
+  version "0.1.1"
+  sha256 "ebc523d5e0c1e66930276c479a988d91a09716a7e82e22c76193d34d99260edb"
 
   url "https://github.com/Kwerro/kwerro-studio/releases/download/v#{version}/Kwerro-Studio-#{version}-mac-universal.dmg"
   name "Kwerro Studio"
